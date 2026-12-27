@@ -1,0 +1,40 @@
+@font-face { font-family: "Last Lands"; src: url("letters.woff2") format("woff2"); font-display: swap; }
+
+:root { --night: #0d0a18; --stone: #1f1829; --brass: #8d6b3a; --gold: #e8b75c; --ink: #d6cdbf; --faint: #a297ab; }
+
+* { box-sizing: border-box; }
+html { background: var(--night); color: var(--ink); color-scheme: dark; }
+body { margin: 0; font: 1.125rem/1.65 Charter, "Iowan Old Style", Georgia, serif; }
+main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+main { padding-bottom: 3rem; }
+a { color: var(--gold); text-underline-offset: 0.2em; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
+
+h1, h2, h3 { font-family: "Last Lands", Georgia, serif; font-weight: normal; color: var(--gold); line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.6rem; margin: 2.5rem 0 1rem; }
+h2 { font-size: 1.9rem; margin: 2.75rem 0 0.75rem; }
+h3 { font-size: 1.4rem; margin: 2rem 0 0.5rem; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+li::marker { color: var(--brass); }
+
+.top { width: 100%; max-width: 1280px; margin: 0 auto; }
+.top img { width: 100%; }
+.first { font-size: 1.35rem; line-height: 1.5; margin-top: 1.5rem; }
+.soon { color: var(--faint); }
+
+.shown { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 1280px; margin: 2.5rem auto; padding: 0 1.25rem; }
+.shown figure { margin: 0; }
+.shown img { width: 100%; border: 2px solid var(--brass); }
+.shown figcaption { color: var(--faint); font-size: 1rem; padding-top: 0.4rem; }
+
+.home { display: block; font-family: "Last Lands", Georgia, serif; font-size: 1.4rem; text-decoration: none; padding-top: 1.5rem; }
+footer { border-top: 2px solid var(--stone); padding-top: 1.25rem; padding-bottom: 3rem; color: var(--faint); font-size: 1rem; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+
+@media (max-width: 40rem) {
+	.shown { grid-template-columns: 1fr; }
+	h1 { font-size: 2.1rem; }
+	h2 { font-size: 1.6rem; }
+}
