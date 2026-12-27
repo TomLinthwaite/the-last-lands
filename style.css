@@ -24,6 +24,8 @@ li::marker { color: var(--brass); }
 .first { font-size: 1.35rem; line-height: 1.5; margin-top: 1.5rem; }
 .soon { color: var(--faint); }
 
+.film { display: block; width: calc(100% - 2.5rem); max-width: 60rem; height: auto; margin: 2.5rem auto 0; border: 2px solid var(--brass); }
+
 .shown { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 1280px; margin: 2.5rem auto; padding: 0 1.25rem; }
 .shown figure { margin: 0; }
 .shown img { width: 100%; border: 2px solid var(--brass); }
