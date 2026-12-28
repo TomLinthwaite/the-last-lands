@@ -23,6 +23,8 @@ li::marker { color: var(--brass); }
 .top img { width: 100%; }
 .first { font-size: 1.35rem; line-height: 1.5; margin-top: 1.5rem; }
 .soon { color: var(--faint); }
+.get { display: inline-block; background: #7e2028; color: #ffecbe; border: 2px solid var(--gold); padding: 0.7rem 1.6rem; font-family: "Last Lands", Georgia, serif; font-size: 1.5rem; text-decoration: none; }
+.get:hover { background: #9e2e2e; }
 
 .film { display: block; width: calc(100% - 2.5rem); max-width: 60rem; height: auto; margin: 2.5rem auto 0; border: 2px solid var(--brass); }
 
