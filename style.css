@@ -34,20 +34,9 @@ li::marker { color: var(--brass); }
 .shown figcaption { color: var(--faint); font-size: 1rem; padding-top: 0.4rem; }
 
 .crowd { max-width: 1280px; margin: 3.5rem auto; padding: 0 1.25rem; text-align: center; }
-.crowd h2, .music h2 { margin-top: 0; }
+.crowd h2 { margin-top: 0; }
 .crowd p { max-width: 40rem; margin: 0 auto 1.5rem; }
 .crowd div { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 1.25rem 1.1rem; }
-
-.music { max-width: 46rem; margin: 3.5rem auto; padding: 1.5rem 1.25rem; background: var(--stone); border: 2px solid var(--brass); text-align: center; transition: border-color 0.6s; }
-.music p { margin: 0.75rem 0; }
-.music.fighting { border-color: #c8323c; }
-.music button { min-height: 2.75rem; margin: 0.25rem; padding: 0.4rem 1.2rem; background: var(--night); color: var(--ink); border: 2px solid var(--brass); font-family: "Last Lands", Georgia, serif; font-size: 1.2rem; cursor: pointer; }
-.music button:hover:enabled { border-color: var(--gold); }
-.music button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.music button[aria-pressed="true"] { background: var(--gold); color: var(--night); border-color: var(--gold); }
-.music button:disabled { opacity: 0.45; cursor: default; }
-.music .fight { background: #7e2028; color: #ffecbe; border-color: var(--gold); }
-.music .says { display: inline-block; min-width: 13rem; color: var(--faint); }
 
 .parts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
 .parts h2 { margin-top: 1.5rem; }
@@ -59,9 +48,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
 
 @media (max-width: 40rem) {
 	.shown, .parts { grid-template-columns: 1fr; }
-	.crowd, .music { margin: 2.5rem auto; }
-	.music { margin-left: 1.25rem; margin-right: 1.25rem; }
-	.music .says { display: block; }
+	.crowd { margin: 2.5rem auto; }
 	.crowd img:nth-child(n+15) { display: none; }
 	h1 { font-size: 2.1rem; }
 	h2 { font-size: 1.6rem; }
